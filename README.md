@@ -1,334 +1,153 @@
-\# 📅 Task Scheduler Optimization System
+# 📅 Task Scheduler Optimization System
 
+An intelligent task scheduling and optimization platform powered by **Python, Greedy Heuristic, and Google OR-Tools CP-SAT**.
 
+The system automatically allocates tasks to qualified resources while considering dependencies, deadlines, skills, and working-hour constraints.
 
-An intelligent task scheduling and optimization platform that uses \*\*Greedy Heuristic\*\* and \*\*Google OR-Tools CP-SAT\*\* to allocate tasks to suitable resources while considering task dependencies, deadlines, skills, and working-hour constraints.
+## 🚀 Project Overview
 
+Task Scheduler Optimization System simplifies complex scheduling problems through intelligent algorithms.
 
+It provides an interactive dashboard to generate optimized schedules, compare algorithms, analyze resource utilization, and visualize task allocation using interactive Gantt charts.
 
-\## 🚀 Project Overview
+## ✨ Key Features
 
+- Intelligent task scheduling
+- Greedy Heuristic scheduling algorithm
+- Google OR-Tools CP-SAT optimization
+- Skill-based resource allocation
+- Task dependency management
+- Deadline-aware scheduling
+- Interactive Gantt chart visualization
+- Greedy vs CP-SAT performance comparison
+- Resource utilization analysis
+- Scheduling history using SQLite
+- Optimized schedule CSV download
 
-
-The Task Scheduler Optimization System is designed to simplify complex scheduling problems by automatically assigning tasks to qualified resources and generating optimized schedules.
-
-
-
-It provides an interactive dashboard to compare scheduling algorithms, analyze performance metrics, visualize task allocation through Gantt charts, and maintain scheduling history.
-
-
-
-\## ✨ Key Features
-
-
-
-\- \*\*Intelligent Task Scheduling:\*\* Automatically schedules tasks based on their requirements.
-
-\- \*\*Greedy Heuristic:\*\* Generates a schedule using a heuristic-based approach.
-
-\- \*\*CP-SAT Optimization:\*\* Uses Google OR-Tools constraint programming for optimization.
-
-\- \*\*Resource Allocation:\*\* Assigns tasks to resources based on required skills.
-
-\- \*\*Dependency Management:\*\* Considers task dependencies during scheduling.
-
-\- \*\*Deadline Management:\*\* Evaluates task completion against deadlines.
-
-\- \*\*Interactive Gantt Chart:\*\* Visualizes task timelines and resource assignments.
-
-\- \*\*Performance Comparison:\*\* Compares Greedy and CP-SAT scheduling results.
-
-\- \*\*Resource Utilization:\*\* Displays allocated working hours for each resource.
-
-\- \*\*Scheduling History:\*\* Stores and displays previous scheduling runs using SQLite.
-
-\- \*\*CSV Export:\*\* Allows users to download the optimized schedule.
-
-
-
-\## 🛠️ Technology Stack
-
-
+## 🛠️ Technology Stack
 
 | Technology | Purpose |
-
 |---|---|
-
-| Python | Core programming language |
-
+| Python | Core programming |
 | Streamlit | Interactive dashboard |
-
-| Google OR-Tools | CP-SAT optimization |
-
+| Google OR-Tools | Constraint optimization |
 | Pandas | Data processing |
-
 | NumPy | Numerical operations |
-
-| Plotly | Interactive visualizations |
-
-| SQLite | Scheduling history storage |
-
+| Plotly | Interactive charts |
+| SQLite | Database |
 | Pytest | Testing |
 
+## 📁 Project Structure
 
+    Task-Scheduler-Optimization-System
+    │
+    ├── app.py
+    │
+    ├── data
+    │   ├── tasks.csv
+    │   └── resources.csv
+    │
+    ├── src
+    │   ├── __init__.py
+    │   ├── greedy.py
+    │   ├── cpsat_solver.py
+    │   ├── metrics.py
+    │   └── database.py
+    │
+    ├── tests
+    │   └── test_sched.py
+    │
+    ├── assets
+    │
+    ├── requirements.txt
+    ├── README.md
+    └── .gitignore
 
-\## 🏗️ Project Architecture
+## ⚙️ Installation and Setup
 
+### 1. Clone Repository
 
+    git clone https://github.com/Pranali-mcerc/Task-Scheduler-Optimization-System.git
 
-```text
+### 2. Navigate to Project
 
-Task-Scheduler-Optimization-System/
+    cd Task-Scheduler-Optimization-System
 
-│
+### 3. Create Virtual Environment
 
-├── app.py
+    python -m venv venv
 
-│
+### 4. Activate Virtual Environment
 
-├── data/
+For Windows PowerShell:
 
-│   ├── tasks.csv
+    .\venv\Scripts\Activate.ps1
 
-│   └── resources.csv
+### 5. Install Dependencies
 
-│
+    pip install -r requirements.txt
 
-├── src/
+### 6. Run Application
 
-│   ├── \_\_init\_\_.py
+    streamlit run app.py
 
-│   ├── greedy.py
+Open the localhost URL displayed in the terminal.
 
-│   ├── cpsat\_solver.py
+## 📊 How the System Works
 
-│   ├── metrics.py
+1. Loads task and resource information from CSV files.
+2. Configures scheduling parameters.
+3. Executes the Greedy scheduling algorithm.
+4. Executes the CP-SAT optimization algorithm.
+5. Compares scheduling performance.
+6. Displays optimized task allocation through a Gantt chart.
+7. Analyzes resource utilization.
+8. Generates the final optimized schedule.
+9. Allows CSV export and scheduling history review.
 
-│   └── database.py
+## 🎯 Optimization Objectives
 
-│
+The application supports three optimization objectives:
 
-├── tests/
+- **Lateness:** Focuses on reducing task lateness.
+- **Makespan:** Focuses on reducing overall schedule completion time.
+- **Hybrid:** Combines scheduling objectives.
 
-│   └── test\_sched.py
+## 📈 Dashboard Modules
 
-│
+- Project Overview
+- Task Details
+- Resource Details
+- Scheduler Settings
+- Optimization Results
+- Performance Comparison
+- KPI Analysis
+- Interactive Gantt Chart
+- Resource Utilization
+- Final Optimized Schedule
+- Scheduling History
 
-├── assets/
+## 🧪 Testing
 
-│
+Run the tests using:
 
-├── requirements.txt
+    pytest -v
 
-├── README.md
+## 🔮 Future Enhancements
 
-├── .gitignore
+- Dynamic task priority management
+- Advanced resource allocation
+- Real-time scheduling updates
+- Additional optimization algorithms
+- Advanced scheduling analytics
+- Enhanced reporting
 
-└── database.py
+## 👩‍💻 Author
 
-```
+**Pranali Golesar**
 
+GitHub: [Pranali-mcerc](https://github.com/Pranali-mcerc)
 
+## 📄 License
 
-\## ⚙️ Installation and Setup
-
-
-
-\### 1. Clone the Repository
-
-
-
-```bash
-
-git clone https://github.com/Pranali-mcerc/Task-Scheduler-Optimization-System.git
-
-```
-
-
-
-\### 2. Navigate to the Project Directory
-
-
-
-```bash
-
-cd Task-Scheduler-Optimization-System
-
-```
-
-
-
-\### 3. Create a Virtual Environment
-
-
-
-```bash
-
-python -m venv venv
-
-```
-
-
-
-\### 4. Activate the Virtual Environment
-
-
-
-\*\*Windows PowerShell:\*\*
-
-
-
-```powershell
-
-.\\venv\\Scripts\\Activate.ps1
-
-```
-
-
-
-\### 5. Install Dependencies
-
-
-
-```bash
-
-pip install -r requirements.txt
-
-```
-
-
-
-\### 6. Run the Application
-
-
-
-```bash
-
-streamlit run app.py
-
-```
-
-
-
-Open the local URL displayed in your terminal to access the dashboard.
-
-
-
-\## 📊 How It Works
-
-
-
-1\. Load task and resource information from CSV files.
-
-2\. Configure the scheduling horizon and optimization objective.
-
-3\. Run the Greedy Heuristic scheduling algorithm.
-
-4\. Run the CP-SAT optimization algorithm.
-
-5\. Compare the generated schedules using performance metrics.
-
-6\. Visualize optimized task allocation using the interactive Gantt chart.
-
-7\. Analyze resource utilization.
-
-8\. Download the final optimized schedule as a CSV file.
-
-9\. Review previous scheduling runs.
-
-
-
-\## 🎯 Optimization Objectives
-
-
-
-The system supports three optimization objectives:
-
-
-
-\- \*\*Lateness:\*\* Focuses on reducing task lateness.
-
-\- \*\*Makespan:\*\* Focuses on reducing the overall schedule completion time.
-
-\- \*\*Hybrid:\*\* Combines scheduling objectives.
-
-
-
-\## 📈 Dashboard Modules
-
-
-
-\- Project Overview
-
-\- Task Details
-
-\- Resource Details
-
-\- Scheduler Settings
-
-\- Greedy vs CP-SAT Comparison
-
-\- Optimization KPIs
-
-\- Interactive Gantt Chart
-
-\- Resource Utilization
-
-\- Final Optimized Schedule
-
-\- Scheduling History
-
-
-
-\## 🧪 Testing
-
-
-
-Run the test suite using:
-
-
-
-```bash
-
-pytest -v
-
-```
-
-
-
-\## 🔮 Future Enhancements
-
-
-
-\- Dynamic task priority management.
-
-\- Advanced resource allocation strategies.
-
-\- Real-time scheduling updates.
-
-\- Additional optimization algorithms.
-
-\- Advanced scheduling analytics.
-
-\- Enhanced reporting and visualization.
-
-
-
-\## 👩‍💻 Author
-
-
-
-\*\*Pranali Golesar\*\*
-
-
-
-GitHub: \[Pranali-mcerc](https://github.com/Pranali-mcerc)
-
-
-
-\## 📄 License
-
-
-
-This project is developed for educational and portfolio purposes.
-
+Developed for educational and portfolio purposes.
